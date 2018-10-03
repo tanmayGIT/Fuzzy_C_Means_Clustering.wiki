@@ -32,7 +32,7 @@ The new fuzzy local neighborhood factor can automatically determine the spatial 
 
 ### References 
 
-[1] W. Cai and D. Zhang, “Fast and Robust Fuzzy C-Means Clustering Algorithms Incorporating Local Information for Image Segmentation,” vol. 2, pp. 1–27. (https://www.sciencedirect.com/science/article/pii/S0031320306003451)
+[1] W. Cai and D. Zhang, “Fast and Robust Fuzzy C-Means Clustering Algorithms Incorporating Local Information for Image Segmentation,” vol. 2, pp. 1–27. (http://parnec.nuaa.edu.cn/papers/journal/2007/wcai-PR07.pdf)
 
 [2] T. Lei, X. Jia, Y. Zhang, S. Member, L. He, and S. Member, “Significantly Fast and Robust Fuzzy C-Means Clustering Algorithm Based on Morphological Reconstruction and Membership Filtering,”, pp. 1–15, 2017. (https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=8265186)
 
