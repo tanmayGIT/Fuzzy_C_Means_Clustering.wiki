@@ -28,3 +28,4 @@ These two algorithms introduce the mean and median of the neighbors within a spe
 ## Fuzzy Local Information C-Means Clustering (FLICM) Algorithm 
 This algorithm can handle the defect of the selection of parameter ![symbol a](https://latex.codecogs.com/gif.latex?a) or (![symbol lamda](https://latex.codecogs.com/gif.latex?%5Clambda)), as well as promoting the image segmentation performance. In FLICM, a novel fuzzy factor is defined to replace the parameter a used in EnFCM and FCM_S and its variants, and the parameter  used in FGFCM and its variants. 
 The new fuzzy local neighborhood factor can automatically determine the spatial and gray level relationship and is fully free of any parameter selection.
+
