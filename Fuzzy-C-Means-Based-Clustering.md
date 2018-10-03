@@ -29,3 +29,15 @@ These two algorithms introduce the mean and median of the neighbors within a spe
 This algorithm can handle the defect of the selection of parameter ![symbol a](https://latex.codecogs.com/gif.latex?a) or (![symbol lamda](https://latex.codecogs.com/gif.latex?%5Clambda)), as well as promoting the image segmentation performance. In FLICM, a novel fuzzy factor is defined to replace the parameter a used in EnFCM and FCM_S and its variants, and the parameter  used in FGFCM and its variants. 
 The new fuzzy local neighborhood factor can automatically determine the spatial and gray level relationship and is fully free of any parameter selection.
 
+
+### References 
+
+[1] W. Cai and D. Zhang, “Fast and Robust Fuzzy C-Means Clustering Algorithms Incorporating Local Information for Image Segmentation,” vol. 2, pp. 1–27.
+
+[2] T. Lei, X. Jia, Y. Zhang, S. Member, L. He, and S. Member, “Significantly Fast and Robust Fuzzy C-Means Clustering Algorithm Based on Morphological Reconstruction and Membership Filtering,”, pp. 1–15, 2017.
+
+[3] S. Krinidis and V. Chatzis, “A Robust Fuzzy Local Information C-means Clustering Algorithm,” no. May, 2010.
+
+[4] H. L. Capitaine, C. Fre ́licot, M. Laboratoire, I. A, and U. D. L. Rochelle, “A fast fuzzy c-means algorithm for color image segmentation,” no. July, 2011.
+
+[5] W. Cai, S. Chen, and D. Zhang, “Fast and robust fuzzy c -means cluster- ing algorithms incorporating local information for image segmentation,” vol. 40, pp. 825–838, 2007.
